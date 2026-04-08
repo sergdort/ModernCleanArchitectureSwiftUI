@@ -15,7 +15,7 @@ As an example we going to build an app that lets us explore [Movies](https://dev
 
 ## How to run the example
 
-You will need to install the Tuist first. You can follow their official [documentation](https://docs.tuist.dev/en/guides/quick-start/install-tuist) on how do do that. Once you've got tuist installed. You need to run two commands in the root of the project folder
+You will need to install the Tuist first. You can follow their official [documentation](https://tuist.dev/en/docs/guides/install-tuist) on how do do that. Once you've got tuist installed. You need to run two commands in the root of the project folder
 
 ```
 tuist install
