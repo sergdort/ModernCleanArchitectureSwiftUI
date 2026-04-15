@@ -39,6 +39,7 @@ let package = Package(
         .package(url: "https://github.com/apollographql/apollo-ios.git", exact: "1.12.2"),
         .package(url: "https://github.com/pointfreeco/swift-tagged.git", exact: "0.10.0"),
         .package(url: "https://github.com/exyte/PopupView.git", exact: "4.0.0"),
-        .package(url: "https://github.com/pointfreeco/swift-composable-architecture.git", exact: "1.13.1")
+        .package(url: "https://github.com/pointfreeco/swift-composable-architecture.git", exact: "1.13.1"),
+        .package(url: "https://github.com/pointfreeco/swift-navigation", exact: "2.3.1"),
     ]
 )

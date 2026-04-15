@@ -1,4 +1,5 @@
 {
+  "originHash" : "8502c181f1f30cbc4f4304e622b6d42f3dce2d1e9030dab438ccb90fa1d41b2d",
   "pins" : [
     {
       "identity" : "apollo-ios",
@@ -113,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/pointfreeco/swift-navigation",
       "state" : {
-        "revision" : "e28911721538fa0c2439e92320bad13e3200866f",
-        "version" : "2.2.3"
+        "revision" : "ae208d1a5cf33aee1d43734ea780a09ada6e2a21",
+        "version" : "2.3.1"
       }
     },
     {
@@ -163,5 +164,5 @@
       }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
